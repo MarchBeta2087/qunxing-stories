@@ -6,6 +6,8 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 LICENSE text eol=lf
+# GPG 公钥按 LF 检出，避免换行结尾差异影响导入。
+*.asc text eol=lf
 
 # 图片等二进制文件不做换行转换。
 *.png binary
