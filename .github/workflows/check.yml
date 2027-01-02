@@ -1,5 +1,9 @@
 name: 仓库校验
 
+# CI 目前只在 GitHub 端运行。从 Codeberg 或以邮件补丁投稿时，
+# 请先在本地运行 `node scripts/check.mjs` 与 `node scripts/self-test.mjs`，
+# 见 CONTRIBUTING 的“通过 Codeberg 贡献”“通过邮箱贡献”。
+
 on:
   push:
     branches: [main]
@@ -10,9 +14,13 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check:
-    name: 目录、元数据与故事索引
+    name: 目录、元数据、索引与贡献文档
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,3 +31,6 @@ jobs:
 
       - name: 运行仓库校验脚本
         run: node scripts/check.mjs
+
+      - name: 运行反向自测
+        run: node scripts/self-test.mjs
