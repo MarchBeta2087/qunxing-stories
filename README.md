@@ -8,7 +8,7 @@
 
 | 许可协议 | 作者 | 故事 | 发布日期 |
 | --- | --- | --- | --- |
-| [CC BY-SA 4.0](cc-by-sa-4-0/README.md) | MarchBeta2087 | [《Haskell 社与瑞典语社的周六战争》](<cc-by-sa-4-0/MarchBeta2087/Haskell 社与瑞典语社的周六战争.md>) | 2026-12-31 |
+| [CC BY-SA 4.0](cc-by-sa-4-0/README.md) | MarchBeta2087 | [《Haskell 社与瑞典语社的周六战争》](<cc-by-sa-4-0/MarchBeta2087/Haskell 社与瑞典语社的周六战争.md>) | 2027-01-02 |
 
 完整列表见各许可目录中的 `README.md`。
 
