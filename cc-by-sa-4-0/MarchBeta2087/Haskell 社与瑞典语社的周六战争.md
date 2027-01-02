@@ -78,5 +78,5 @@ $y = f(x), x \in A$
 
 - 作者：MarchBeta2087
 - 许可协议：CC BY-SA 4.0
-- 发布日期：2026-12-31
+- 发布日期：2027-01-02
 - 设定来源：[群星中学设定](https://github.com/MarchBeta2087/qunxing-middle)
