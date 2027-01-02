@@ -261,7 +261,7 @@ export function checkRepository(root = MODULE_ROOT) {
         `^${markdownLink.replace('%s', SETTING_URL)}，${markdownLink.replace('%s', SETTING_MIRROR_URL)}$`,
       );
       const githubOnly = new RegExp(`^\\[[^\\]]+\\]\\(${escapeRegExp(SETTING_URL)}\\)$`).test(source);
-      if (!fullPattern.test(source) && !githubOnly) {
+      if (!fullPattern.test(source)) {
         if (githubOnly) {
           report(
             file,
